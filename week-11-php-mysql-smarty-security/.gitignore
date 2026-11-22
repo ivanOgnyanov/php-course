@@ -1,0 +1,15 @@
+# настройки с пароли - не се качват
+secure/.env
+vulnerable/attacker/stolen_cookies.txt
+
+# зависимости и временни файлове на Smarty
+secure/vendor/
+secure/templates_c/*
+secure/cache/*
+secure/logs/*
+secure/public/pics/*
+!**/.gitkeep
+!secure/public/pics/.htaccess
+
+# архив на старата версия - по желание може да се махне от .gitignore
+arhiv_2025/

@@ -1,0 +1,21 @@
+# настройки с пароли
+**/.env
+week-11-php-mysql-smarty-security/vulnerable/attacker/stolen_cookies.txt
+
+# зависимости (възстановяват се с composer install)
+**/vendor/
+
+# компилирани шаблони, кеш, логове на Smarty
+**/templates_c/*
+**/cache/*
+**/logs/*
+!**/.gitkeep
+
+# качени снимки и разрязани парчета
+**/pics/*
+!**/pics/.htaccess
+!**/pics/.gitkeep
+
+# Office временни файлове
+~$*
+*.tmp

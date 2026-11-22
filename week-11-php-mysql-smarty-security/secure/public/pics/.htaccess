@@ -1,0 +1,4 @@
+# Качените файлове никога не се изпълняват като PHP код
+<FilesMatch "\.(php|phtml|phar|phps)$">
+    Require all denied
+</FilesMatch>
